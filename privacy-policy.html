@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Minimal 개인정보처리방침 · Privacy Policy</title>
+<title>Moku 개인정보처리방침 · Privacy Policy</title>
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #1d1f24; }
   h1 { font-size: 1.6em; margin-bottom: 0.2em; }
@@ -13,51 +13,106 @@
 </style>
 </head>
 <body>
-<h1>Daily Minimal 개인정보처리방침</h1>
-<p class="muted">적용 앱: 데일리 미니멀 워치페이스(com.dailyminimal.watchface), 데일리 미니멀 위젯(com.dailyminimal.widgets)<br>시행일: 2026년 12월 13일</p>
+<h1>Moku 개인정보처리방침 (Moku Watch · Moku Widgets)</h1>
+<p class="muted">적용 앱: Moku Watch 워치페이스와 폰 동반앱(com.mokuapps.watchface), Moku Widgets(com.mokuapps.widgets)<br>시행일: 2026년 12월 13일 (1.1 반영)</p>
 
-<h2>1. 수집하는 정보</h2>
-<p>두 앱은 <strong>어떤 개인정보도 수집하지 않습니다.</strong> 두 앱에는 인터넷 권한이 없어서, 기기 밖으로 정보를 보낼 수 없습니다. 광고, 분석 도구, 계정이나 로그인 기능도 없습니다.</p>
+<h2>1. 요약</h2>
+<p>세 앱 모두 개발자가 개인정보를 수집하지 않습니다. 광고, 분석 도구, 계정·로그인이 없고 개발자가 운영하는 서버도 없습니다. 인터넷은 아래 두 경우에만 쓰입니다.</p>
+<ul>
+<li><strong>날씨 위젯</strong>(위젯 앱, 선택): 노르웨이 기상청(MET Norway)에서 예보를 받습니다.</li>
+<li><strong>기기 내 AI</strong>(동반앱, 지원 폰에서만): Google의 기기 내 AI 라이브러리(ML Kit GenAI, Gemini Nano)가 모델 관리와 Google 진단을 위해 인터넷을 쓸 수 있습니다.</li>
+</ul>
+<p>워치페이스 자체에는 인터넷 권한이 없습니다.</p>
 
-<h2>2. 기기 안에 저장되는 정보</h2>
-<p>위젯 앱에서 입력한 메모, D-day 제목과 날짜, 위젯 꾸미기 설정은 사용자의 휴대폰 안에만 저장됩니다. 사용자가 Android 백업을 켜 두었다면, 이 정보는 Google 계정 백업에 포함될 수 있습니다. 이 백업은 Google이 관리하며 개발자는 볼 수 없습니다. 앱을 삭제하면 이 정보도 함께 지워집니다.</p>
-<p>워치페이스는 걸음 수, 배터리, 알림 수 등 시계가 제공하는 컴플리케이션 값을 화면에 보여 주기만 하고, 그 값을 저장하거나 보내지 않습니다.</p>
+<h2>2. 기기 안에만 저장되는 정보</h2>
+<p>위젯 앱의 메모, 손글씨 메모, D-day 목록(제목·날짜·음력·알림 설정), 할 일, 습관·물 마시기·기분 기록, 시간표, 세계 시계 도시, 빠른 연락처(고른 이름과 번호), 링크, 위젯 꾸미기 설정, 사진 위젯용으로 고른 사진의 축소본, 날씨 예보 캐시는 휴대폰 안(앱 전용 저장소)에만 저장됩니다. 동반앱의 저장한 조합과 설정도 휴대폰 안에만 있습니다. Android 백업을 켜 두었다면 Google 계정 백업에 포함될 수 있으며, 이 백업은 Google이 관리하고 개발자는 볼 수 없습니다. 앱을 삭제하면 함께 지워집니다.</p>
+<p>워치페이스는 시계가 제공하는 컴플리케이션 값(걸음 수, 배터리, 심박수, 날씨, 일정 등)을 화면에 보여 주기만 하고 저장하거나 보내지 않습니다.</p>
 
-<h2>3. 제3자 제공</h2>
-<p>수집하는 정보가 없으므로 제3자에게 제공하는 정보도 없습니다. 결제는 Google Play가 처리하며, 개발자는 구매자의 결제 정보를 받지 않습니다.</p>
+<h2>3. 날씨 위젯과 MET Norway</h2>
+<p>날씨 위젯을 추가했을 때만, 위치를 소수점 둘째 자리(약 1km)로 반올림한 좌표를 MET Norway Locationforecast API(api.met.no)에 보내 예보를 받습니다. 요청에는 앱 이름과 이 사이트 주소가 담긴 User-Agent가 들어가며, 이름·이메일·기기 식별자는 보내지 않습니다. MET Norway는 서비스 운영을 위해 IP 주소 같은 일반 접속 기록을 자체 방침에 따라 처리할 수 있습니다. 예보 자료: MET Norway, CC BY 4.0.</p>
 
-<h2>4. 아동의 개인정보</h2>
-<p>두 앱은 연령과 상관없이 어떤 개인정보도 수집하지 않습니다.</p>
+<h2>4. 동반앱의 기기 내 AI</h2>
+<p>지원 폰에서는 문장으로 디자인 찾기, 사진 색 맞추기, 오늘의 추천 한마디, 사용법 질문에 Google의 기기 내 AI(Gemini Nano, Android AICore)를 씁니다. 입력한 문장과 고른 사진은 휴대폰 안에서 처리되며 개발자에게 전송되거나 저장되지 않습니다. 이 라이브러리는 모델 다운로드·업데이트와 Google 진단 정보(사용 통계·오류 기록) 전송을 위해 인터넷을 쓸 수 있으며, 이는 Google 개인정보처리방침을 따릅니다. 미지원 폰에서는 AI 없이 기기 안 규칙으로 동작합니다.</p>
 
-<h2>5. 문의</h2>
+<h2>5. 선택 권한과 쓰임 (위젯 앱)</h2>
+<p>모두 선택 사항이며 해당 위젯의 설정 화면에서 켤 때만 묻습니다. 읽은 정보는 기기 밖으로 보내지 않습니다.</p>
+<ul>
+<li><strong>캘린더 읽기</strong>(일정·달력·하루 시계 위젯): 앞으로의 일정을 위젯에 표시만 합니다.</li>
+<li><strong>대략 위치</strong>(일출·일몰·날씨 위젯): 설정 화면에서 누를 때 한 번만 읽고 반올림한 좌표를 저장합니다. 백그라운드 위치는 쓰지 않으며 도시를 고르면 필요 없습니다.</li>
+<li><strong>걸음 수</strong>(헬스 커넥트, 걸음 수 위젯): 오늘 걸음 수 합계만 읽고 쓰기는 하지 않습니다. 백그라운드 읽기는 위젯 자동 갱신용입니다.</li>
+<li><strong>블루투스 연결</strong>(배터리·블루투스 위젯): 연결된 기기의 이름과 배터리만 읽습니다. 기기 검색·위치 용도로 쓰지 않습니다.</li>
+<li><strong>알림 접근</strong>(음악 위젯, 선택): 재생 중인 곡 정보와 재생 버튼만 씁니다. 알림 내용을 읽거나 저장하지 않습니다.</li>
+<li><strong>연락처</strong>(빠른 연락처 위젯): 시스템 연락처 선택기로 고른 사람의 이름과 번호만 받습니다. 연락처 전체 읽기 권한은 쓰지 않습니다.</li>
+<li><strong>알림</strong>(D-day·타이머·뽀모도로): 기기 안에서 만든 알림만 보냅니다.</li>
+<li><strong>사진</strong>(사진 위젯, D-day 배경): 시스템 사진 선택기로 고른 사진만 읽습니다.</li>
+<li><strong>배경화면 설정</strong>(배경화면 만들기): 앱이 만든 그림을 배경화면으로 적용할 때만 씁니다.</li>
+<li><strong>설치된 앱 목록</strong>(앱 바로가기·아이콘 꾸미기): 홈 화면 앱(런처 앱)만 조회합니다. QUERY_ALL_PACKAGES는 쓰지 않습니다.</li>
+<li><strong>방해 금지 접근</strong>(빠른 설정 위젯): 허용한 경우에만 무음 모드로 전환합니다.</li>
+</ul>
+
+<h2>6. 제3자 제공</h2>
+<p>개발자가 수집하는 정보가 없으므로 개발자가 제3자에게 제공하는 정보도 없습니다. 날씨 요청은 MET Norway로, 기기 내 AI의 진단 정보는 Google로 가며 위 3·4항과 같습니다. 결제는 Google Play가 처리하며 개발자는 결제 정보를 받지 않습니다.</p>
+<p>위젯 앱의 "친구에게 보내기"는 D-day나 위젯 디자인을 링크 안에 담아 사용자가 고른 앱(메신저 등)으로 보냅니다. 내용은 링크의 # 뒤에만 들어 있어 링크를 여는 웹 페이지(GitHub Pages)에도 전송되지 않으며, 개발자는 이를 받거나 저장하지 않습니다. 메모, 사진, 할 일, 연락처, 링크, 위치는 담기지 않습니다.</p>
+
+<h2>7. 아동의 개인정보</h2>
+<p>세 앱은 연령과 상관없이 개발자가 개인정보를 수집하지 않습니다.</p>
+
+<h2>8. 문의</h2>
 <p>이메일: <a href="mailto:harimauzang@gmail.com">harimauzang@gmail.com</a></p>
 
-<h2>6. 변경</h2>
+<h2>9. 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 공지하고 시행일을 고칩니다.</p>
 
 <hr style="margin-top:3em">
 
-<h1 lang="en">Daily Minimal Privacy Policy</h1>
-<div lang="en">
-<p class="muted">Applies to: Daily Minimal Watch Face (com.dailyminimal.watchface) and Daily Minimal Widgets (com.dailyminimal.widgets)<br>Effective: December 13, 2026</p>
+<h1 lang="en">Moku Privacy Policy (Moku Watch · Moku Widgets)</h1>
+<p class="muted">Applies to: Moku Watch and its phone companion app (com.mokuapps.watchface), and Moku Widgets (com.mokuapps.widgets)<br>Effective: December 13, 2026 (updated for version 1.1)</p>
 
-<h2>1. Information we collect</h2>
-<p>Neither app collects <strong>any personal information</strong>. Both apps have no internet permission, so they cannot send data off your device. They have no ads, no analytics and no account or login.</p>
+<h2>1. Summary</h2>
+<p>The developer does not collect personal information through any of the three apps. There are no ads, no analytics, no account or login, and no developer-run server. The internet is used only in two cases:</p>
+<ul>
+<li><strong>Weather widget</strong> (widgets app, optional): forecasts come from the Norwegian Meteorological Institute (MET Norway).</li>
+<li><strong>On-device AI</strong> (companion app, supported phones only): Google's on-device AI library (ML Kit GenAI, Gemini Nano) may use the internet to manage its model and send diagnostics to Google.</li>
+</ul>
+<p>The watch face itself has no internet permission.</p>
 
-<h2>2. Information stored on your device</h2>
-<p>The memos, D-day titles and dates, and widget style settings you enter in the widgets app are stored only on your phone. If you turned on Android backup, they may be included in your Google account backup, which Google manages and the developer cannot access. Uninstalling the app deletes this information.</p>
-<p>The watch face only displays complication values provided by your watch, such as steps, battery and notifications. It does not store or transmit them.</p>
+<h2>2. Information stored only on your device</h2>
+<p>In the widgets app, memos, handwritten notes, the D-day list (titles, dates, lunar setting, reminders), to-dos, habit, water and mood records, timetable, world clock cities, quick contacts (the names and numbers you pick), links, widget style settings, downscaled copies of photos you pick and the weather forecast cache are stored only on your phone, in the app's private storage. The companion app's saved combinations and settings also stay on your phone. If Android backup is on, this data may be included in your Google account backup, which Google manages and the developer cannot access. Uninstalling an app deletes its data.</p>
+<p>The watch face only displays complication values provided by your watch (steps, battery, heart rate, weather, events and so on). It does not store or transmit them.</p>
 
-<h2>3. Sharing with third parties</h2>
-<p>We collect nothing, so we share nothing. Payments are processed by Google Play, and the developer never receives your payment details.</p>
+<h2>3. Weather widget and MET Norway</h2>
+<p>Only when you add a Weather widget, coordinates rounded to two decimal places (about 1 km) are sent to the MET Norway Locationforecast API (api.met.no) to get a forecast. Requests carry a User-Agent with the app name and this site's address; no name, email or device identifier is sent. MET Norway may process ordinary connection data such as IP addresses to run its service, under its own policy. Forecast data: MET Norway, CC BY 4.0.</p>
 
-<h2>4. Children's privacy</h2>
-<p>Neither app collects personal information from anyone, of any age.</p>
+<h2>4. On-device AI in the companion app</h2>
+<p>On supported phones, Google's on-device AI (Gemini Nano via Android AICore) is used to find designs from a description, match colors to a photo, write a short daily pick note and answer help questions. Your text and photos are processed on the phone; they are not sent to the developer and are not stored. The library may use the internet to download and update its model and to send diagnostics (usage statistics and error logs) to Google, under Google's privacy policy. On other phones the app works without AI, using rules on the device.</p>
 
-<h2>5. Contact</h2>
+<h2>5. Optional permissions and how they are used (widgets app)</h2>
+<p>All are optional and requested only when you turn on the related widget in its settings screen. Nothing read with them leaves your device.</p>
+<ul>
+<li><strong>Read calendar</strong> (Agenda, Calendar and Day dial widgets): upcoming events are only shown on the widget.</li>
+<li><strong>Approximate location</strong> (Sunrise &amp; sunset and Weather widgets): read once when you tap the button in settings; rounded coordinates are saved. No background location; picking a city needs no permission.</li>
+<li><strong>Steps</strong> (Health Connect, Steps widget): only today's total step count is read; nothing is written. Background reading is used only to refresh the widget.</li>
+<li><strong>Bluetooth connect</strong> (Battery and Bluetooth widgets): only names and battery levels of connected devices. Not used to scan for devices or for location.</li>
+<li><strong>Notification access</strong> (Music widget, optional): used only for the playing track and its play controls. Notification contents are not read or stored.</li>
+<li><strong>Contacts</strong> (Quick contacts widget): only the name and number of people you pick in the system contact picker. No access to your whole contact list.</li>
+<li><strong>Notifications</strong> (D-day, timer, Pomodoro): only local notifications created on your device.</li>
+<li><strong>Photos</strong> (Photo widget, D-day background): only photos you pick in the system photo picker.</li>
+<li><strong>Set wallpaper</strong> (wallpaper maker): used only to apply the picture the app creates.</li>
+<li><strong>List of apps</strong> (App shortcuts, custom icons): only home screen (launcher) apps are listed. QUERY_ALL_PACKAGES is not used.</li>
+<li><strong>Do Not Disturb access</strong> (Quick controls widget): used only to switch to silent mode if you allow it.</li>
+</ul>
+
+<h2>6. Sharing with third parties</h2>
+<p>The developer collects nothing, so the developer shares nothing. Weather requests go to MET Norway and on-device AI diagnostics go to Google, as described in sections 3 and 4. Payments are processed by Google Play; the developer never receives your payment details.</p>
+<p>"Send to a friend" in the widgets app puts a D-day or a widget design inside a link that you send with an app you choose (for example a messenger). The data sits after the # in the link, so it is not sent even to the web page that opens the link (GitHub Pages), and the developer never receives or stores it. Memos, photos, to-dos, contacts, links and locations are never included.</p>
+
+<h2>7. Children's privacy</h2>
+<p>The developer does not collect personal information from anyone, of any age, through these apps.</p>
+
+<h2>8. Contact</h2>
 <p>Email: <a href="mailto:harimauzang@gmail.com">harimauzang@gmail.com</a></p>
 
-<h2>6. Changes</h2>
+<h2>9. Changes</h2>
 <p>If this policy changes, we will post the update on this page and revise the effective date.</p>
 </div>
 </body>
