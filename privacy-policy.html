@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Moku 개인정보처리방침 (Moku Watch · Moku Widgets)</h1>
-<p class="muted">적용 앱: Moku Watch 워치페이스와 폰 동반앱(com.mokuapps.watchface), Moku Widgets(com.mokuapps.widgets)<br>시행일: 2026년 12월 13일 (1.1 반영)</p>
+<p class="muted">적용 앱: Moku Watch 워치페이스와 폰 동반앱(com.mokuapps.watchface), Moku Widgets(com.mokuapps.widgets)<br>시행일: 2026년 12월 13일 (1.2 반영)</p>
 
 <h2>1. 요약</h2>
 <p>세 앱 모두 개발자가 개인정보를 수집하지 않습니다. 광고, 분석 도구, 계정·로그인이 없고 개발자가 운영하는 서버도 없습니다. 인터넷은 아래 두 경우에만 쓰입니다.</p>
@@ -27,6 +27,8 @@
 <h2>2. 기기 안에만 저장되는 정보</h2>
 <p>위젯 앱의 메모, 손글씨 메모, D-day 목록(제목·날짜·음력·알림 설정), 할 일, 습관·물 마시기·기분 기록, 시간표, 세계 시계 도시, 빠른 연락처(고른 이름과 번호), 링크, 위젯 꾸미기 설정, 사진 위젯용으로 고른 사진의 축소본, 날씨 예보 캐시는 휴대폰 안(앱 전용 저장소)에만 저장됩니다. 동반앱의 저장한 조합과 설정도 휴대폰 안에만 있습니다. Android 백업을 켜 두었다면 Google 계정 백업에 포함될 수 있으며, 이 백업은 Google이 관리하고 개발자는 볼 수 없습니다. 앱을 삭제하면 함께 지워집니다.</p>
 <p>워치페이스는 시계가 제공하는 컴플리케이션 값(걸음 수, 배터리, 심박수, 날씨, 일정 등)을 화면에 보여 주기만 하고 저장하거나 보내지 않습니다.</p>
+<p>Moku Widgets의 워치 앱(기록 타일·컴플리케이션, 선택)은 휴대폰과 시계 사이에서 Google Play 서비스의 Wearable 데이터 계층으로 첫 번째 물 위젯의 오늘 잔 수·목표와 첫 번째 습관 위젯의 이름·오늘 체크 여부·연속 일수만 주고받습니다. 이 앱들은 이를 위해 인터넷을 쓰지 않으며 개발자에게 보내지 않습니다. 시계에는 마지막 값만 보관됩니다.</p>
+<p>워치페이스 스튜디오(Moku Widgets, 선택)는 사용자가 만든 워치페이스 파일을 휴대폰 안에서 만들고, Google이 제공하는 검증 도구로 휴대폰 안에서 검사한 뒤, 같은 데이터 계층으로 사용자의 시계에만 보냅니다. 디자인과 파일은 개발자에게 보내지 않으며, 서명용 키는 이 휴대폰 안에만 만들어져 밖으로 나가지 않습니다.</p>
 
 <h2>3. 날씨 위젯과 MET Norway</h2>
 <p>날씨 위젯을 추가했을 때만, 위치를 소수점 둘째 자리(약 1km)로 반올림한 좌표를 MET Norway Locationforecast API(api.met.no)에 보내 예보를 받습니다. 요청에는 앱 이름과 이 사이트 주소가 담긴 User-Agent가 들어가며, 이름·이메일·기기 식별자는 보내지 않습니다. MET Norway는 서비스 운영을 위해 IP 주소 같은 일반 접속 기록을 자체 방침에 따라 처리할 수 있습니다. 예보 자료: MET Norway, CC BY 4.0.</p>
@@ -39,7 +41,8 @@
 <ul>
 <li><strong>캘린더 읽기</strong>(일정·달력·하루 시계 위젯): 앞으로의 일정을 위젯에 표시만 합니다.</li>
 <li><strong>대략 위치</strong>(일출·일몰·날씨 위젯): 설정 화면에서 누를 때 한 번만 읽고 반올림한 좌표를 저장합니다. 백그라운드 위치는 쓰지 않으며 도시를 고르면 필요 없습니다.</li>
-<li><strong>걸음 수</strong>(헬스 커넥트, 걸음 수 위젯): 오늘 걸음 수 합계만 읽고 쓰기는 하지 않습니다. 백그라운드 읽기는 위젯 자동 갱신용입니다.</li>
+<li><strong>걸음 수</strong>(헬스 커넥트, 걸음 수 위젯): 오늘 걸음 수 합계만 읽습니다. 백그라운드 읽기는 위젯 자동 갱신용입니다.</li>
+<li><strong>물 기록 쓰기</strong>(헬스 커넥트, 물 위젯, 선택): 물 위젯 설정에서 켠 경우에만, 기록한 한 잔마다 물 기록(양·시각)을 헬스 커넥트에 씁니다. −를 누르면 이 앱이 쓴 기록을 지웁니다. 물 기록은 읽지 않습니다.</li>
 <li><strong>블루투스 연결</strong>(배터리·블루투스 위젯): 연결된 기기의 이름과 배터리만 읽습니다. 기기 검색·위치 용도로 쓰지 않습니다.</li>
 <li><strong>알림 접근</strong>(음악 위젯, 선택): 재생 중인 곡 정보와 재생 버튼만 씁니다. 알림 내용을 읽거나 저장하지 않습니다.</li>
 <li><strong>연락처</strong>(빠른 연락처 위젯): 시스템 연락처 선택기로 고른 사람의 이름과 번호만 받습니다. 연락처 전체 읽기 권한은 쓰지 않습니다.</li>
@@ -66,7 +69,7 @@
 <hr style="margin-top:3em">
 
 <h1 lang="en">Moku Privacy Policy (Moku Watch · Moku Widgets)</h1>
-<p class="muted">Applies to: Moku Watch and its phone companion app (com.mokuapps.watchface), and Moku Widgets (com.mokuapps.widgets)<br>Effective: December 13, 2026 (updated for version 1.1)</p>
+<p class="muted">Applies to: Moku Watch and its phone companion app (com.mokuapps.watchface), and Moku Widgets (com.mokuapps.widgets)<br>Effective: December 13, 2026 (updated for version 1.2)</p>
 
 <h2>1. Summary</h2>
 <p>The developer does not collect personal information through any of the three apps. There are no ads, no analytics, no account or login, and no developer-run server. The internet is used only in two cases:</p>
@@ -79,6 +82,8 @@
 <h2>2. Information stored only on your device</h2>
 <p>In the widgets app, memos, handwritten notes, the D-day list (titles, dates, lunar setting, reminders), to-dos, habit, water and mood records, timetable, world clock cities, quick contacts (the names and numbers you pick), links, widget style settings, downscaled copies of photos you pick and the weather forecast cache are stored only on your phone, in the app's private storage. The companion app's saved combinations and settings also stay on your phone. If Android backup is on, this data may be included in your Google account backup, which Google manages and the developer cannot access. Uninstalling an app deletes its data.</p>
 <p>The watch face only displays complication values provided by your watch (steps, battery, heart rate, weather, events and so on). It does not store or transmit them.</p>
+<p>The Moku Widgets watch app (logging tile and complication, optional) exchanges only today's glass count and goal of your first Water widget and the name, today's check and streak of your first Habit widget between your phone and watch, through the Wearable Data Layer of Google Play services. The apps do not use the internet for this and nothing is sent to the developer. The watch keeps only the latest values.</p>
+<p>The watch face studio (Moku Widgets, optional) builds the watch face file you design on your phone, checks it on the phone with Google's validation tool, and sends it only to your own watch through the same Data Layer. Designs and files are not sent to the developer, and the signing key for these watch faces is created on the phone and never leaves it.</p>
 
 <h2>3. Weather widget and MET Norway</h2>
 <p>Only when you add a Weather widget, coordinates rounded to two decimal places (about 1 km) are sent to the MET Norway Locationforecast API (api.met.no) to get a forecast. Requests carry a User-Agent with the app name and this site's address; no name, email or device identifier is sent. MET Norway may process ordinary connection data such as IP addresses to run its service, under its own policy. Forecast data: MET Norway, CC BY 4.0.</p>
@@ -91,7 +96,8 @@
 <ul>
 <li><strong>Read calendar</strong> (Agenda, Calendar and Day dial widgets): upcoming events are only shown on the widget.</li>
 <li><strong>Approximate location</strong> (Sunrise &amp; sunset and Weather widgets): read once when you tap the button in settings; rounded coordinates are saved. No background location; picking a city needs no permission.</li>
-<li><strong>Steps</strong> (Health Connect, Steps widget): only today's total step count is read; nothing is written. Background reading is used only to refresh the widget.</li>
+<li><strong>Steps</strong> (Health Connect, Steps widget): only today's total step count is read. Background reading is used only to refresh the widget.</li>
+<li><strong>Write hydration</strong> (Health Connect, Water widget, optional): only if you turn it on in the Water widget settings, each glass you log is written to Health Connect as a hydration entry (amount and time). Tapping − deletes the entry this app wrote. Hydration data is not read.</li>
 <li><strong>Bluetooth connect</strong> (Battery and Bluetooth widgets): only names and battery levels of connected devices. Not used to scan for devices or for location.</li>
 <li><strong>Notification access</strong> (Music widget, optional): used only for the playing track and its play controls. Notification contents are not read or stored.</li>
 <li><strong>Contacts</strong> (Quick contacts widget): only the name and number of people you pick in the system contact picker. No access to your whole contact list.</li>
